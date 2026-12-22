@@ -1,6 +1,8 @@
 # HypBot Discord Server Builder
 
-Before I change a Discord server, I want to know who will have access, how I’ll check the result and how I can undo the change. I built HypBot to help me do that. I use one Discord application with a separate profile for each approved server. I review changes privately, then check the actual permissions after I apply them.
+I built HypBot to help me manage Discord permissions without losing track of who could see each channel. I use a separate profile for each approved server and review changes privately before applying them.
+
+The live Alpha review passed all 43 checks. Channel history stayed intact, older welcome messages stayed private and the bot’s temporary permission to manage channels was removed.
 
 This public repository explains the architecture, permission model, privacy controls, and evidence I use. The live application source, server profiles, credentials, member data, and operational logs remain private.
 
