@@ -1,6 +1,6 @@
 # HypBot Discord Server Builder
 
-I built HypBot to make Discord server changes reviewable, reversible, and easier to verify. The project uses one owner-controlled Discord application with isolated profiles for each approved server. It separates private staging, live changes, verification, and recovery instead of treating one successful command as proof that the whole server is correct.
+Before I change a Discord server, I want to know who will have access, how I’ll check the result and how I can undo the change. I built HypBot to help me do that. I use one Discord application with a separate profile for each approved server. I review changes privately, then check the actual permissions after I apply them.
 
 This public repository explains the architecture, permission model, privacy controls, and evidence I use. The live application source, server profiles, credentials, member data, and operational logs remain private.
 
